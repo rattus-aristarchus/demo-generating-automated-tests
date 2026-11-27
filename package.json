@@ -1,19 +1,27 @@
 {
   "name": "demo-generate-automated-tests",
-  "type": "module",  
+  "type": "module",
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test",
+    "lint": "eslint test/",
+    "format:check": "prettier --check test/ playwright.config.ts eslint.config.mjs tsconfig.json",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^20.17.6",
-    "typescript": "^5.6.3",
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.48.2",
+    "@types/node": "^20.17.6",
+    "allure-js-commons": "^3.0.6",
     "allure-playwright": "^3.0.6",
-    "allure-js-commons": "^3.0.6"
+    "eslint": "^10.15.0",
+    "eslint-plugin-playwright": "^2.12.2",
+    "prettier": "^3.10.1",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.74.0"
   }
 }
